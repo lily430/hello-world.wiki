@@ -8,7 +8,7 @@
 
 ```
 public class HelloWorld{
-        public static void main(String[] args) {
+        public static void main(String[] args) { /<args는 다른 이름으로도 바꿔도 실행이 된다.
                 System.out.println("Hello World");
         }
 }
